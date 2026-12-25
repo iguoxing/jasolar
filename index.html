@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JA Solar 晶澳太阳能｜出海调研报告（2026年12月）</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#16202e; --ink2:#46566b; --ink3:#7b8899;
+  --line:#e3e8ee; --brand:#0b6b5e; --brand2:#0f8f7c; --accent:#c9552e;
+  --good:#0f8f7c; --warn:#d98a1f; --bad:#c0392b; --soft:#eef4f2; --soft2:#fbf4ee;
+  --shadow:0 1px 2px rgba(16,32,48,.05),0 8px 28px rgba(16,32,48,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Arial,sans-serif;
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px 80px}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* header */
+header{background:linear-gradient(135deg,#0a4f47 0%,#0b6b5e 45%,#12806d 100%);color:#fff;padding:44px 0 38px;margin-bottom:26px}
+header .wrap{padding-bottom:0}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;opacity:.75;margin-bottom:14px}
+h1{font-size:34px;line-height:1.3;margin:0 0 12px;font-weight:700;letter-spacing:-.01em}
+.sub{font-size:16px;opacity:.9;max-width:760px;margin:0 0 22px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px}
+.meta span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.18);padding:5px 12px;border-radius:20px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);margin-bottom:28px}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 28px;white-space:nowrap}
+nav a{padding:13px 12px;font-size:13px;color:var(--ink2);border-bottom:2px solid transparent}
+nav a:hover{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+
+/* layout */
+section{margin-bottom:38px;scroll-margin-top:64px}
+h2{font-size:23px;margin:0 0 6px;font-weight:700;display:flex;align-items:center;gap:12px}
+h2 .num{font-size:12px;font-weight:700;color:#fff;background:var(--brand);border-radius:6px;
+  padding:4px 9px;letter-spacing:.06em}
+h2 .num.special{background:var(--accent)}
+.specialbox{border:1px solid #f0d3c6;background:linear-gradient(180deg,#fffaf7,#fff);border-radius:14px;padding:2px 0 0}
+.specialbox .sb-head{background:linear-gradient(90deg,#c9552e,#e08a55);color:#fff;border-radius:12px 12px 0 0;padding:12px 24px;font-size:13px;font-weight:700;letter-spacing:.06em}
+.specialbox section{margin:0;padding:22px 24px 24px;background:transparent}
+.tier{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px}
+.tier .t{border:1px solid var(--line);border-radius:10px;padding:14px;background:#fff}
+.tier .t .lv{font-size:11px;font-weight:700;color:#fff;background:var(--brand);display:inline-block;padding:2px 8px;border-radius:5px;margin-bottom:8px}
+.tier .t:nth-child(2) .lv{background:#2b5c9b}.tier .t:nth-child(3) .lv{background:#9a6610}.tier .t:nth-child(4) .lv{background:var(--accent)}
+.tier .t .tn{font-weight:700;font-size:13.5px;margin-bottom:5px}
+.tier .t .td{font-size:12px;color:var(--ink2);line-height:1.6}
+@media(max-width:820px){.tier{grid-template-columns:1fr}}
+.lead{color:var(--ink2);font-size:14.5px;margin:0 0 20px;padding-left:44px}
+h3{font-size:17px;margin:26px 0 10px;font-weight:700}
+h4{font-size:15px;margin:18px 0 8px;font-weight:700;color:var(--brand)}
+p{margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;box-shadow:var(--shadow);margin-bottom:16px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:820px){.g2,.g3,.g4{grid-template-columns:1fr}h1{font-size:26px}.lead{padding-left:0}}
+
+/* kpi */
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;box-shadow:var(--shadow)}
+.kpi .v{font-size:27px;font-weight:700;color:var(--brand);line-height:1.2;letter-spacing:-.02em}
+.kpi .v small{font-size:14px;font-weight:600}
+.kpi .l{font-size:12.5px;color:var(--ink2);margin-top:7px}
+.kpi .n{font-size:11.5px;color:var(--ink3);margin-top:5px}
+
+/* table */
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);margin-bottom:14px}
+th{background:#f0f4f3;color:var(--ink);font-weight:700;text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2)}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fafcfb}
+td strong{color:var(--ink)}
+caption{caption-side:bottom;text-align:left;font-size:12px;color:var(--ink3);padding:9px 13px}
+
+/* tags */
+.tag{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:5px;font-weight:600;white-space:nowrap}
+.t-red{background:#fdecea;color:#b3352a}.t-amber{background:#fdf2df;color:#9a6610}
+.t-green{background:#e6f4f0;color:#0b6b5e}.t-gray{background:#eef1f4;color:#5c6b7d}
+.t-blue{background:#e9f0fa;color:#2b5c9b}
+
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:6px}
+.callout{border-left:4px solid var(--brand);background:var(--soft);padding:14px 18px;border-radius:0 10px 10px 0;margin:14px 0;font-size:14px}
+.callout.warn{border-left-color:var(--warn);background:#fdf8ee}
+.callout.bad{border-left-color:var(--bad);background:#fdf0ee}
+.callout b{color:var(--ink)}
+.src{font-size:11.5px;color:var(--ink3);vertical-align:super;cursor:help}
+
+/* chart */
+.chart{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:14px}
+.chart .ct{font-size:14px;font-weight:700;margin-bottom:4px}
+.chart .cs{font-size:12px;color:var(--ink3);margin-bottom:18px}
+.bar{display:grid;grid-template-columns:110px 1fr 62px;align-items:center;gap:10px;margin-bottom:10px;font-size:12.5px}
+.bar .bl{color:var(--ink2);text-align:right}
+.bar .bt{height:20px;background:#eef2f4;border-radius:4px;overflow:hidden}
+.bar .bf{height:100%;border-radius:4px;background:linear-gradient(90deg,#0b6b5e,#2aa58c)}
+.bar .bf.alt{background:linear-gradient(90deg,#c9552e,#e28a55)}
+.bar .bf.gray{background:linear-gradient(90deg,#8fa0b3,#b9c5d1)}
+.bar .bv{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--ink3);margin:10px 0 0 120px}
+
+/* timeline */
+.tl{position:relative;padding-left:26px;margin:8px 0 4px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:#cfe0dc}
+.tl .it{position:relative;margin-bottom:16px}
+.tl .it:before{content:"";position:absolute;left:-23px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px #cfe0dc}
+.tl .yr{font-size:12px;font-weight:700;color:var(--brand);letter-spacing:.04em}
+.tl .tt{font-weight:700;font-size:14.5px;margin:1px 0 2px}
+.tl .dd{font-size:13px;color:var(--ink2)}
+
+/* matrix */
+.mx{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.mx .cell{border-radius:9px;padding:12px;font-size:12.5px;min-height:86px;border:1px solid transparent}
+.mx .h{background:#f0f4f3;font-weight:700;color:var(--ink);min-height:auto;text-align:center;padding:7px}
+.mx .c1{background:#e9f5f1;border-color:#d4e9e2}
+.mx .c2{background:#fdf6e8;border-color:#f2e3c4}
+.mx .c3{background:#fdeeeb;border-color:#f5d6d0}
+.mx .cell b{display:block;margin-bottom:5px;font-size:12px;color:var(--ink)}
+@media(max-width:820px){.mx{grid-template-columns:1fr}}
+
+/* footer sources */
+.sources{font-size:12.5px;color:var(--ink2)}
+.sources li{margin-bottom:7px;word-break:break-all}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;font-size:12px;color:var(--ink3)}
+.note{font-size:12.5px;color:var(--ink3);margin-top:8px}
+@media print{nav{display:none}header{background:#0b6b5e!important;-webkit-print-color-adjust:exact}body{background:#fff}.card,.kpi,.chart,.tablewrap{box-shadow:none}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Overseas Expansion Research · 企业出海调研</div>
+    <h1>JA Solar 晶澳太阳能<br>出海调研报告</h1>
+    <p class="sub">以 www.jasolar.com 官网为切入点，结合公司公告、财报、行业与贸易政策公开信息，系统评估其全球化阶段、区域结构、海外产能、竞争位置、合规壁垒与数字化获客能力，并给出可执行的策略建议。</p>
+    <div class="meta">
+      <span>研究对象：晶澳太阳能科技股份有限公司（002459.SZ）</span>
+      <span>报告日期：2026-12-25</span>
+      <span>数据截点：2026 年三季报 / 12 月公开披露</span>
+      <span>口径：公开信息，非投资建议</span>
+    </div>
+  </div>
+</header>
+
+<nav><div class="wrap">
+  <a href="#s0">摘要</a><a href="#s1">企业与官网画像</a><a href="#s2">全球化现状</a>
+  <a href="#s3">海外产能</a><a href="#s4">市场与竞争</a><a href="#s5">贸易壁垒</a>
+  <a href="#s55" style="color:var(--accent);font-weight:700">专题·认证与市场匹配</a>
+  <a href="#s6">数字化诊断</a><a href="#s7">策略建议</a><a href="#s8">监测指标</a><a href="#s9">来源</a>
+</div></nav>
+
+<div class="wrap">
+
+<!-- 0 -->
+<section id="s0">
+  <h2><span class="num">00</span>核心结论（一页速览）</h2>
+  <p class="lead">一句话判断：晶澳已完成从「卖组件」到「卖全球化能力」的跃迁，但出海的高占比是<b>防御性成果</b>而非盈利解药，下一程的胜负手在股权合规、碳数据与光储协同。</p>
+
+  <div class="grid g4" style="margin-bottom:16px">
+    <div class="kpi"><div class="v">180<small> +</small></div><div class="l">产品覆盖国家和地区</div><div class="n">16 家海外销售公司 · 8 个运营中心<span class="src">[1][6]</span></div></div>
+    <div class="kpi"><div class="v">68.46<small>%</small></div><div class="l">2026H1 组件海外出货占比</div><div class="n">2025 全年 51.29%，2026Q1 曾达 77.16%<span class="src">[6][8]</span></div></div>
+    <div class="kpi"><div class="v">70.53<small>%</small></div><div class="l">2026H1 境外收入占比</div><div class="n">境外 123.41 亿元，同比 +4.21%<span class="src">[6]</span></div></div>
+    <div class="kpi"><div class="v">3.02<small>%</small></div><div class="l">2026H1 境外毛利率</div><div class="n">境内为 −2.86%，海外是唯一正毛利来源<span class="src">[6]</span></div></div>
+  </div>
+
+  <div class="card">
+    <h4 style="margin-top:0">六条主要判断</h4>
+    <ol>
+      <li><b>海外已是主盘。</b>境外收入占比从 2025H1 的 49.54% 升至 2026H1 的 70.53%，境内收入同比 −57.25%，境外 +4.21%；组件业务仍在亏损（毛利率 −1.74%），海外是唯一正毛利区域。<span class="src">[6]</span></li>
+      <li><b>出海进入 3.0 阶段：</b>产品出口（180+ 国）→ 标杆订单（Masdar 首批 3GW）→ 产能共建（阿曼 6GW 电池+3GW 组件、埃及 2+2GW+1GWh）。官网自述「从产品出口到产能共建」。<span class="src">[1][7]</span></li>
+      <li><b>美国市场已「合规化退出」。</b>亚利桑那 2GW 组件厂以约 2.27 亿美元转让给康宁；越南基地被裁 52.54% 反倾销 + 68.15% 反补贴（合计约 120.69%）；晶澳被列入 UFLPA 实体清单。美国路径从「建厂套利」变为「让出控制权、保留技术与少数权益」。<span class="src">[3][11][15][14]</span></li>
+      <li><b>新产能在中东/北非，且股权卡在 24.9%。</b>FEOC/PFE 规则下中资持股 ≥25% 即丧失 IRA 抵免资格，阿曼项目持股 24.9% 是典型的合规架构设计。<span class="src">[7]</span></li>
+      <li><b>行业出口结构发生位移：</b>2026 年前三季度首次出现「量减价升」，非洲 +43.04%、大洋洲 +45.26%，拉美 −6.36% 是唯一负增长区域；11 月欧洲同比 −52%，沙特成为最大单一目的地。<span class="src">[10][2]</span></li>
+      <li><b>官网是优秀的品牌资产、但还不是获客资产。</b>11 个语种、6 大洲案例库、认证背书体系完整，但缺区域化落地页、案例更新滞后、无显式询盘/线索捕获闭环，与「近七成海外收入」的数字化水平不匹配。<span class="src">[官网实测]</span></li>
+    </ol>
+  </div>
+
+  <div class="callout"><b>关键矛盾：</b>海外收入占比越高，暴露在贸易与合规政策下的敞口越大。2026 年前三季度归母净利 −36.40 亿元、资产负债率一度逼近 79%，说明「全球化」解决了订单来源问题，尚未解决盈利与资本结构问题。<span class="src">[4][8]</span></div>
+  <div class="callout" style="border-left-color:var(--accent);background:#fdf3ee"><b>专题模块：</b>见 <a href="#s55">「资质认证体系与匹配市场」</a> —— 独立章节，把晶澳 95 张证书按四层阶梯拆解，并逐市场核对「认证 ↔ 准入 ↔ 订单」的匹配关系，含认证覆盖 × 市场优先级矩阵与补证优先级清单。</div>
+</section>
+
+<!-- 1 -->
+<section id="s1">
+  <h2><span class="num">01</span>企业与官网画像</h2>
+  <p class="lead">先看「它是谁、靠什么出海、官网承载了什么」。</p>
+
+  <div class="grid g2">
+    <div class="card">
+      <h4 style="margin-top:0">公司沿革与资本路径</h4>
+      <div class="tl">
+        <div class="it"><div class="yr">2005 / 2007</div><div class="tt">创立 → 纳斯达克上市</div><div class="dd">靳保芳 1996 年进入光伏行业，2005 年创建晶澳；2007-02 于纳斯达克挂牌（JASO），取得美元融资与国际品牌背书。<span class="src">[5]</span></div></div>
+        <div class="it"><div class="yr">2010–2012</div><div class="tt">电池龙头 → 一体化</div><div class="dd">2010 年成为全球最大太阳能电池制造商（电池+组件 1.46GW）；2010 延伸至组件、2012 延伸至发电业务。<span class="src">[5]</span></div></div>
+        <div class="it"><div class="yr">2018 / 2019</div><div class="tt">私有化退市 → 回 A 股</div><div class="dd">2018-07 完成纳斯达克私有化；2019-11 借壳天业通联完成 A 股重组（002459.SZ）。<span class="src">[5]</span></div></div>
+        <div class="it"><div class="yr">2019–2023</div><div class="tt">体量跃迁</div><div class="dd">营收 211.55 亿 → 815.56 亿元，归母净利 12.52 亿 → 70.39 亿元。<span class="src">[5]</span></div></div>
+        <div class="it"><div class="yr">2025–2026</div><div class="tt">周期底部 + 品牌焕新</div><div class="dd">2025 年 2 月启动港股 IPO，至今递表失效未重新递表；2026 年 6 月发布「一个晶澳」品牌架构与「光储智生态」战略。<span class="src">[5][9]</span></div></div>
+      </div>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0">「一个晶澳」品牌与业务架构</h4>
+      <p>以 <b>JA 晶澳</b> 为统一母品牌，协同四大子品牌，把过去分散的业务单元打通为一体化能力：<span class="src">[5][9]</span></p>
+      <ul>
+        <li><b>JA SOLAR（光伏）</b>：TOPCon + BC 双技术路线，DeepBlue 4.0/5.0 全场景组件；垂直一体化「硅片—电池—组件」。</li>
+        <li><b>JA ESS（储能）</b>：「一横一纵」全栈方案，覆盖大型/工商业/户用储能，2025 年事业部单独拆分。</li>
+        <li><b>JA GREEN（智慧能源）</b>：源网荷储算一体化调度；JAE-Link Agent OS 以 5 个 AI 智能体管理园区用能，实测降低用能成本 15%–30%。<span class="src">[6]</span></li>
+        <li><b>JA CAPITAL（资本）</b>：为优质项目与合作伙伴提供长期资源链接与价值共创。</li>
+      </ul>
+      <div class="callout" style="margin-bottom:0">战略含义：从「一次性设备销售」转向「持续性服务收入」，是出海从卖货走向能力输出的组织保障。<span class="src">[6][9]</span></div>
+    </div>
+  </div>
+
+  <h3>官网（www.jasolar.com）作为出海资产的实测画像</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th style="width:150px">维度</th><th>实测情况</th><th style="width:230px">出海价值 / 问题</th></tr></thead>
+    <tbody>
+      <tr><td><strong>多语言</strong></td><td>中文 + English / 日本語 / Deutsch / Italiano / Français / Русский / 한국어 / Español / Português，共 <b>11 个语种版本</b>（/html/en 等静态路径）</td><td><span class="tag t-green">优势</span> 覆盖欧洲、拉美、日韩、俄语区主要市场</td></tr>
+      <tr><td><strong>信息架构</strong></td><td>关于晶澳 / 产品中心 / 解决方案 / 投资者关系 / 可持续发展 / 新闻中心 / 联系我们，共 7 个一级栏目；细分约 40+ 个子页</td><td><span class="tag t-green">优势</span> 结构完整、合规披露充分</td></tr>
+      <tr><td><strong>全球案例库</strong></td><td>按亚洲、欧洲、北美洲、拉丁美洲、非洲、大洋洲 6 大洲筛选，共 9 页约百余个案例</td><td><span class="tag t-amber">待更新</span> 首页首屏多为 MW 级老项目（英国 49MW、巴西 255MW、埃及 10.1MW 等），缺 Masdar 3GW 等新标杆</td></tr>
+      <tr><td><strong>全球网络</strong></td><td>「全球分支机构」页公开 8 处：北京总部、上海营销中心，以及美国圣何塞、德国慕尼黑、日本东京、澳大利亚悉尼、巴西圣保罗、韩国首尔（含本地电话与邮箱）</td><td><span class="tag t-amber">缺口</span> 与「16 家销售公司 / 8 个运营中心」口径差距大，属地联系信息不完整</td></tr>
+      <tr><td><strong>工具与转化</strong></td><td>光/储测算工具（compute.jasolar.com）、产品站（product.jasolar.com）、客服平台（service-csp.jasolar.com）、「经销商加盟」入口、「立即咨询」按钮</td><td><span class="tag t-red">短板</span> 咨询按钮指向联系列表页，无表单/线索捕获/区域路由闭环</td></tr>
+      <tr><td><strong>SEO 细节</strong></td><td>英文站 title 为「PV Solar products Manufacturer, Solar Panel Suppliers India – JaSolar」</td><td><span class="tag t-red">短板</span> 关键词锚定 India，与实际主战场（欧洲/中东/亚太）错配</td></tr>
+      <tr><td><strong>ESG / 背书</strong></td><td>可持续发展独立一级栏目；2026-12 首次获 CDP 气候与水安全「双 A」；官网新闻中心更新至 2026-12-14</td><td><span class="tag t-green">优势</span> 契合欧盟 NZIA 非价格标准与 CBAM 碳数据要求</td></tr>
+    </tbody>
+    <caption>来源：本站页面实测（2026-12-25）、官网「全球分支机构」「经典案例」「新闻中心」栏目。</caption>
+  </table></div>
+</section>
+
+<!-- 2 -->
+<section id="s2">
+  <h2><span class="num">02</span>全球化现状：阶段、结构与财务含义</h2>
+  <p class="lead">用「市场广度 → 收入结构 → 区域分布 → 盈利质量」四层拆解。</p>
+
+  <h3>2.1 出海三阶段叠加</h3>
+  <div class="grid g3">
+    <div class="card"><span class="tag t-blue">阶段一 · 产品出口</span><h4>市场广度</h4><p style="font-size:13.5px">覆盖 180 余个国家和地区；16 家海外销售公司、8 个运营中心、多个全球仓库；据 S&amp;P Global，2024 年全球组件市占率约 14.5%；截至 2026Q1 累计组件出货 346GW。<span class="src">[1]</span></p></div>
+    <div class="card"><span class="tag t-blue">阶段二 · 标杆订单</span><h4>高端市场验证</h4><p style="font-size:13.5px">2025 年被阿联酋 Masdar 阿布扎比 RTC 项目确定为首选供应商，2026 年 7 月完成首批 <b>3GW</b> 组件发运，锁定第一大光伏供应商；项目规划 5.2GW 光伏 + 19GWh 储能。<span class="src">[1]</span></p></div>
+    <div class="card"><span class="tag t-blue">阶段三 · 产能共建</span><h4>本地化制造</h4><p style="font-size:13.5px">阿曼苏哈尔港自贸区 6GW 电池 + 3GW 组件，2026Q1 末投产、Q4 爬坡满产；与全球合作伙伴共建而非独资，风险共担、资源互补。<span class="src">[1][7]</span></p></div>
+  </div>
+
+  <h3>2.2 海外出货占比的「跳升—回落」曲线</h3>
+  <div class="chart">
+    <div class="ct">组件海外出货占比（%）</div>
+    <div class="cs">口径：组件出货量；数据来自公司公告、半年报与业绩说明会</div>
+    <div class="bar"><div class="bl">2025 全年</div><div class="bt"><div class="bf gray" style="width:51.29%"></div></div><div class="bv">51.29</div></div>
+    <div class="bar"><div class="bl">2026 Q1</div><div class="bt"><div class="bf" style="width:77.16%"></div></div><div class="bv">77.16</div></div>
+    <div class="bar"><div class="bl">2026 H1</div><div class="bt"><div class="bf" style="width:68.46%"></div></div><div class="bv">68.46</div></div>
+    <div class="bar"><div class="bl">2026 前三季度</div><div class="bt"><div class="bf alt" style="width:60.92%"></div></div><div class="bv">60.92</div></div>
+    <div class="axis"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+    <p class="note">解读：Q1 的 77.16% 含「出口退税取消前抢出口」的一次性因素（2026 年 3 月组件出口 32GW、同比 +46%），随后逐季回落至 61% 左右，属结构性常态而非持续冲高。<span class="src">[2][4][8][12]</span></p>
+  </div>
+
+  <h3>2.3 区域结构（2026 年前三季度出货占比）</h3>
+  <div class="chart">
+    <div class="ct">境内外与海外分区域出货占比</div>
+    <div class="cs">来源：2026-10-30 投资者关系活动记录表；境内 39%、境外 61%<span class="src">[4]</span></div>
+    <div class="bar"><div class="bl">欧洲</div><div class="bt"><div class="bf" style="width:92%"></div></div><div class="bv">23%</div></div>
+    <div class="bar"><div class="bl">亚洲+大洋洲</div><div class="bt"><div class="bf" style="width:88%"></div></div><div class="bv">22%</div></div>
+    <div class="bar"><div class="bl">美洲</div><div class="bt"><div class="bf" style="width:32%"></div></div><div class="bv">8%</div></div>
+    <div class="bar"><div class="bl">非洲</div><div class="bt"><div class="bf" style="width:28%"></div></div><div class="bv">7%</div></div>
+    <div class="bar"><div class="bl">境内</div><div class="bt"><div class="bf gray" style="width:100%"></div></div><div class="bv">39%</div></div>
+    <p class="note">对比 2024 年美洲收入占比曾达 23.4%，2025 年美洲板块收入下滑超 51%——美洲权重的塌陷是美国关税与 FEOC 直接作用的结果。<span class="src">[5]</span></p>
+  </div>
+
+  <h3>2.4 财务：出海是「利润缓冲垫」，不是「解药」</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th>指标</th><th>2025 全年</th><th>2026 H1</th><th>2026 前三季度</th><th>含义</th></tr></thead>
+    <tbody>
+      <tr><td><strong>营业收入</strong></td><td>491.29 亿元（−29.94%）</td><td>174.98 亿元（−26.80%）</td><td>281.13 亿元（−23.6%）</td><td>量价齐跌后逐季环比修复</td></tr>
+      <tr><td><strong>归母净利润</strong></td><td>−46.08 亿元</td><td>−26.63 亿元</td><td>−36.40 亿元</td><td>Q3 单季 −9.74 亿元，环比减亏 38.99%</td></tr>
+      <tr><td><strong>境外收入</strong></td><td>272.36 亿元（约 55%，−32.62%）</td><td>123.41 亿元（70.53%，<b>+4.21%</b>）</td><td>—</td><td>境内 −57.25%，海外逆势正增长</td></tr>
+      <tr><td><strong>毛利率</strong></td><td>组件 −4.03%（首次负毛利）</td><td>整体 1.29%；境外 <b>3.02%</b> vs 境内 −2.86%</td><td>Q3 1.97%，连续 6 季度修复</td><td>海外是唯一正毛利来源</td></tr>
+      <tr><td><strong>经营现金流</strong></td><td>连续 15 年为正</td><td>—</td><td>累计 +39.81 亿元（Q3 单季 +31.2 亿）</td><td>行业底部的安全垫<span class="src">[5][7]</span></td></tr>
+      <tr><td><strong>资产负债率</strong></td><td>2025Q1 76.33%</td><td>—</td><td>2026Q1 末逼近 79%</td><td>扩产留下的资本结构压力<span class="src">[5]</span></td></tr>
+    </tbody>
+    <caption>来源：2025 年报、2026 半年报（深交所披露 PDF）、2026 三季报及业绩说明会、行业媒体整理。<span class="src">[4][6][7][8]</span></caption>
+  </table></div>
+  <div class="callout warn"><b>值得注意：</b>2026 半年报明确把「出口退税政策取消后新增一定税负成本」与行业竞争加剧、贸易摩擦并列，列为组件业务仍亏损的原因；同时披露受地缘冲突影响物流受阻、个别海外订单触发履约索赔（营业外支出 3.08 亿元）。<span class="src">[6]</span></div>
+</section>
+
+<!-- 3 -->
+<section id="s3">
+  <h2><span class="num">03</span>海外产能与供应链布局</h2>
+  <p class="lead">从「东南亚对美跳板」转向「中东北非辐射欧非中东」，并以 24.9% 股权架构适配 FEOC。</p>
+
+  <div class="tablewrap"><table>
+    <thead><tr><th style="width:110px">基地</th><th style="width:170px">产能 / 投资</th><th>状态与股权</th><th>战略定位与风险</th></tr></thead>
+    <tbody>
+      <tr><td><strong>越南</strong></td><td>1.5GW 硅片 + 3.5GW 电池；境外资产 63.54 亿 + 20.01 亿元（占净资产 32.15% / 10.12%）<span class="src">[6][4]</span></td><td>稳定运营、独立运营模式，投保；2026H1 收益 −0.3 亿 / −0.18 亿元</td><td><span class="tag t-red">对美通道受阻</span> 被裁反倾销 52.54% + 反补贴 68.15%（约 120.69%）；已降级为对欧亚供货基地与东南亚供应支点</td></tr>
+      <tr><td><strong>阿曼 · 苏哈尔港自贸区</strong></td><td>6GW 高效电池 + 3GW 高功率组件；投资约 39.57 亿元人民币<span class="src">[7]</span></td><td>2024-12 公告，与全球合作伙伴共建、引入外部股东、分期实施；<b>晶澳持股 24.9%</b>；2026Q1 末投产，Q4 爬坡满产<span class="src">[1][7]</span></td><td><span class="tag t-green">核心新支点</span> 辐射中东、北非、欧洲；24.9% 精准卡在 FEOC 25% 红线之下；规避东南亚双反</td></tr>
+      <tr><td><strong>埃及 · 苏伊士运河经济区</strong></td><td>2GW 电池（100% 出口）+ 2GW 组件 + 1GWh 储能；总投资约 2.1 亿美元，占地约 20 万㎡<span class="src">[7]</span></td><td>2025-12-18 奠基；晶澳 + 阿联酋 Global South Utilities + 巴林 Infinity Capital + 埃及 AH 集团多国合资；铝材玻璃优先本地采购，创造约 850 个岗位</td><td><span class="tag t-green">本地化样板</span> 电池出口全球、组件与储能供埃及及中东北非；贴近需求 + 本地含量有助于应对原产地规则</td></tr>
+      <tr><td><strong>美国 · 亚利桑那</strong></td><td>2GW 组件，原计划投资 12.44 亿元</td><td>2023 公告 → 2025-04 以约 2.27 亿美元转让给康宁（Corning）；2026-08 再将美国子公司股权转让第三方<span class="src">[3][5][6]</span></td><td><span class="tag t-red">已退出</span> 四大龙头在美产能资产均已处置；FEOC 下「失去补贴即失去获利能力」</td></tr>
+      <tr><td><strong>马来西亚</strong></td><td>2015 年首个海外基地</td><td>历史布局，越南 2016 年启动后形成海外一体化产能<span class="src">[5]</span></td><td><span class="tag t-gray">历史</span> 形成东南亚制造经验积累</td></tr>
+    </tbody>
+    <caption>产能为「铭牌/规划产能」，与实际产出存在差异；股权与投资额以公司公告为准。<span class="src">[6][7]</span></caption>
+  </table></div>
+
+  <div class="callout"><b>架构洞察：</b>截至 2026 年 3 月，全球超 92% 出口美国的光伏组件受各类关税管控；24.9% 已成为跨境制造合作的关键红线（阿特斯、晶科美国项目、隆基美国合资均采类似安排）。晶澳的应对不是「绕开」规则，而是把股权、产能与市场三者重新配平。<span class="src">[7][15]</span></div>
+</section>
+
+<!-- 4 -->
+<section id="s4">
+  <h2><span class="num">04</span>市场结构与竞争格局</h2>
+  <p class="lead">行业出口重心正在位移，龙头之间的差异化已从「谁的海外产能多」转向「谁的技术溢价与本地化能力强」。</p>
+
+  <h3>4.1 中国组件出口：2026 年首次「量减价升」</h3>
+  <div class="grid g2">
+    <div class="chart" style="margin-bottom:0">
+      <div class="ct">2026 前三季度组件出口额分区域同比</div>
+      <div class="cs">总额 196.39 亿美元（+7.76%），出口量 −2.23%，均价 +10.22%<span class="src">[2]</span></div>
+      <div class="bar"><div class="bl">大洋洲</div><div class="bt"><div class="bf" style="width:100%"></div></div><div class="bv">+45.3%</div></div>
+      <div class="bar"><div class="bl">非洲</div><div class="bt"><div class="bf" style="width:95%"></div></div><div class="bv">+43.0%</div></div>
+      <div class="bar"><div class="bl">欧洲</div><div class="bt"><div class="bf" style="width:18%"></div></div><div class="bv">+8.2%</div></div>
+      <div class="bar"><div class="bl">亚洲</div><div class="bt"><div class="bf" style="width:3%"></div></div><div class="bv">+1.2%</div></div>
+      <div class="bar"><div class="bl">拉美</div><div class="bt"><div class="bf alt" style="width:14%"></div></div><div class="bv">−6.4%</div></div>
+      <p class="note">欧洲 79.16 亿美元（占 40.31%）仍是最大市场，但 11 月单月 3.66GW、同比 −52%；沙特以 1.93GW 连续第二个月成为最大单一目的地。<span class="src">[2][10]</span></p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0">对晶澳的三点含义</h4>
+      <ol style="font-size:13.5px">
+        <li><b>欧洲是存量基本盘，不是增量。</b>其 23% 出货占比对应最大区域，但渠道去库存与德国 EEG 2027 补贴条款悬而未决，短期承压。</li>
+        <li><b>非洲/大洋洲是增速最高的增量。</b>与晶澳非洲 7%、亚洲大洋洲 22% 的结构基本吻合，且公司已在南非中标「独家组件供应商」（2026-11 英文站新闻）。<span class="src">[官网实测]</span></li>
+        <li><b>中东是战略级落点。</b> Masdar 3GW + 阿曼/埃及产能 + 沙特需求形成「订单—产能—区位」闭环，是晶澳相对同业最锋利的差异点。</li>
+      </ol>
+      <div class="callout warn" style="margin-bottom:0;font-size:13px"><b>警惕：</b>2026 年 1–11 月组件出口约 215.32GW、同比 −13%；11 月亚太重回最大出口区域（31%），欧洲创年内单月新低。市场轮动速度加快，要求产能可在区域间灵活调配。<span class="src">[2][10]</span></div>
+    </div>
+  </div>
+
+  <h3>4.2 五大龙头出海对比（2025–2026H1）</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th>公司</th><th>2025 组件出货</th><th>2026H1 海外/境外占比</th><th>海外产能重心</th><th>差异化打法</th></tr></thead>
+    <tbody>
+      <tr><td><strong>晶澳科技</strong></td><td>69.563GW（组件销量 66.53GW，并列全球第三）</td><td><b>68.46%</b> 出货 / <b>70.53%</b> 收入</td><td>越南 + 阿曼 + 埃及；美国已退出</td><td>场景化产品矩阵、认证与可融资品牌、Masdar 标杆订单、16 家销售公司</td></tr>
+      <tr><td>晶科能源</td><td>86.8GW（全球第一，七连冠）</td><td>约七成出货 / 75.01% 收入</td><td>越南约 10GW 一体化、沙特 10+10GW、美国佛州 2GW 已让出 75.1% 股权</td><td>TOPCon 规模化 + 120+ 全球营销分支、近 200 国约 4000 家客户</td></tr>
+      <tr><td>隆基绿能</td><td>86.58GW</td><td>组件海外收入占比 65%+ / 59.76% 收入</td><td>马来西亚 8.8GW、越南、美国俄亥俄 5GW（持股降至 25% 以下）、印尼 1.6GW</td><td>All in BC（BC 溢价约 20%）、欧洲高端分布式（德荷市占 &gt;25%）；明确不再海外扩产</td></tr>
+      <tr><td>天合光能</td><td>超 67GW</td><td>53.46% 收入</td><td>泰国/越南/印尼、阿布扎比 5GW（2026-06 投产）、美国得州厂已出售</td><td>「光伏+储能+智慧能源」系统输出；储能 2026H1 海外订单占比 95%+</td></tr>
+      <tr><td>通威股份</td><td>43.25GW（全球第五）</td><td>21.78% 收入（2026 目标 40%）</td><td>沙特 10GW 硅片+电池（2027H1 投产）</td><td>从上游出海口切入：2025 海外电池销量 16.73GW（+73%）；中东非 +370%、亚太 +279%</td></tr>
+    </tbody>
+    <caption>口径提示：「海外出货占比」按组件出货量，「境外收入占比」按合并报表地区收入，不可直接横向排序；通威含农牧业务。来源：各公司年报/半年报摘要、InfoLink、行业整理。<span class="src">[2][3][4][5]</span></caption>
+  </table></div>
+
+  <div class="card">
+    <h4 style="margin-top:0">晶澳的相对优势与相对短板</h4>
+    <div class="grid g2">
+      <div>
+        <p><b>优势</b></p>
+        <ul style="font-size:13.5px">
+          <li>境外收入占比 70.53%，为五家中最高之一，且逆势正增长；</li>
+          <li>认证与第三方背书体系完整：TÜV、CE、Intertek、MCS、KS、CEC、DEWA、BIS、PV CYCLE、Inmetro；Bloomberg 一流可融资品牌、PVEL 十次 Top Performer、RETC 连续六年最高成就、EUPD 五大洲 23 国 Top Brand PV；<span class="src">[1]</span></li>
+          <li>高功率组件有每瓦 5–8 分钱溢价，海外溢价更显著；<span class="src">[13]</span></li>
+          <li>2025 年研发投入 29.58 亿元（占营收 6.02%），2026H1 14.37 亿元（8.21%），有效专利 2478 项。<span class="src">[6]</span></li>
+        </ul>
+      </div>
+      <div>
+        <p><b>短板</b></p>
+        <ul style="font-size:13.5px">
+          <li>储能起步晚：天合 2025 储能 42.8 亿元营收/6.29 亿毛利、晶科 5.2GWh 出货（+384%），晶澳渠道与技术优势不明显；<span class="src">[5][8]</span></li>
+          <li>营收结构单一，组件贡献九成以上收入，第二曲线尚未形成规模；<span class="src">[5]</span></li>
+          <li>海外产能毛利率普遍低于国内（行业估算海外 12%–15% vs 国内 18%–22%），中东建 1GW 组件厂投资约为国内 1.5–2 倍；<span class="src">[2]</span></li>
+          <li>港股 IPO 递表失效未重递，海外扩产的资本工具受限。<span class="src">[5]</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section id="s5">
+  <h2><span class="num">05</span>贸易壁垒与合规风险（核心章节）</h2>
+  <p class="lead">出海深水区，合规已从「加分项」变成「准入前置」。以下按市场逐层拆解。</p>
+
+  <h3>5.1 美国：从原产地审查转向「股权 + 供应链」穿透</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th style="width:150px">措施</th><th>最新状态（截至 2026-12）</th><th>对晶澳的量化影响</th></tr></thead>
+    <tbody>
+      <tr><td><strong>东南亚四国双反</strong></td><td>2025-04-21 终裁；越南反倾销 58.07%–271.28%、反补贴 68.15%–542.64%；2025-06-24 征税指令</td><td><span class="tag t-red">高</span> 晶澳越南实体 AD 52.54% + CVD 68.15% ≈ <b>120.69%</b>，对美出口经济性基本丧失<span class="src">[11]</span></td></tr>
+      <tr><td><strong>301 / 对华双反</strong></td><td>光伏电池、组件 301 关税 50%；2026-02 日落复审终裁、05-27 USITC 损害终裁，措施再延五年；普遍税率 238.95%</td><td><span class="tag t-red">高</span> 中国原产地刚性成本层；2026-11 历史复审期税率下调至 4.76% 仅涉旧账清算，不撤令、不改现行税率<span class="src">[13][15]</span></td></tr>
+      <tr><td><strong>FEOC / PFE（大而美法案）</strong></td><td>2026-07-04 生效：单个受限外国实体持股 ≥25%、多实体合计 ≥40% 即丧失抵免资格；2026 年起组件受限国零部件成本 ≤50%（2030 年 15%）；2027 年起组件须满足 55% 美国产含量</td><td><span class="tag t-red">高</span> 阿曼项目持股 <b>24.9%</b> 的直接原因；在美资产全部处置；「产地转移不能自动消除合规风险」<span class="src">[7][15]</span></td></tr>
+      <tr><td><strong>232 多晶硅措施</strong></td><td>2026-08-06 签署、<b>2026-12-04 生效</b>：多晶硅及下游加征 15%，并设最低进口价（多晶硅 21 美元/kg、硅片 100 美元/kg、电池 0.22 美元/W、组件 0.38 美元/W）</td><td><span class="tag t-amber">中高</span> 不分原产国的全球性门槛，直接干预定价，低价出货路径被封<span class="src">[14][15]</span></td></tr>
+      <tr><td><strong>UFLPA</strong></td><td>2022-06 执法；2025-01 新增 37 家（含<b>晶澳太阳能</b>）；2026-07-31 再增 43 家、清单由 144 升至 187 家；截至 2026-08 累计查扣逾 1.67 万批次、货值近 37 亿美元</td><td><span class="tag t-red">高</span> 可反驳推定 + 举证责任倒置，需逐级追溯至石英石矿源；构成「不出关税也拿不到订单」的隐性壁垒<span class="src">[15]</span></td></tr>
+      <tr><td><strong>Solar IV / 追溯关税</strong></td><td>2026-09-11 印度、印尼、老挝终裁（双反叠加最高 268.06%）；2025-08 CIT 裁定东南亚关税豁免令无效，2026-02 司法部撤回上诉、判决生效</td><td><span class="tag t-amber">中高</span> 越南出口美国面临 2022-04 至 2024-06 追溯关税风险；「转第三国」路径同步收窄<span class="src">[12][13]</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">净结果：中国组件直接对美出口额约 1.02 亿美元，不足同期光伏产品出口总额的 1%；截至 2026-03 全球超 92% 出口美国组件受关税管控。<span class="src">[13][7]</span></p>
+
+  <h3>5.2 欧盟 / 印度 / 拉美 / 国内政策</h3>
+  <div class="grid g2">
+    <div class="card">
+      <h4 style="margin-top:0">欧盟：NZIA + CBAM + 碳足迹</h4>
+      <ul style="font-size:13.5px">
+        <li><b>NZIA</b>：2025-12-30 起成员国须将非价格标准（可持续性、供应链韧性、网络安全、CSR）应用于至少 30% 可再生拍卖（或每年 6GW）；对「第三国依赖超 50%」的技术（含光伏）要求最终产品不得在该国组装、至少四种关键组件及逆变器/电池片不得来自该国。</li>
+        <li><b>CBAM</b>：2026-01-01 正式收费，铝（边框/支架）已在首批清单且中国默认值偏高；2026-09 欧洲议会通过扩围立场，拟 2028 年起纳入光伏组件、跟踪器、支架。</li>
+        <li><b>SSI</b>：2027-01-01 起进入 EEA/瑞士/英国的组件，至少 80% 须来自通过 SSI ESG 标准认证的基地；法国对碳足迹 ≤530 kgCO₂eq/kWc 组件给 5.5% 优惠增值税（否则 20%）。</li>
+        <li>2026-03-04 欧委会再提《工业加速器法案》加码。</li>
+      </ul>
+      <p class="note" style="margin-bottom:0">→ 碳数据治理、绿证互认（GEC 获 RE100 认可但在欧盟 PFCR/法国规则下不完全采信）成为出海必备；中国牵头的 IEC 63667-1 预计 2027 年发布，是缓解路径。<span class="src">[2][10]</span></p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0">印度：从「组件市场」变「电池市场」</h4>
+      <ul style="font-size:13.5px">
+        <li><b>BCD</b>：组件 40%、电池 25%；<b>ALMM</b> List-I（组件）2024-04 恢复强制，List-II（电池）2026-06-01 强制生效，注册电池产能仅约 31GW、可外售约 2.6GW。</li>
+        <li>2025 年 1–11 月中国组件对印出口 9.98GW（−39.66%），印度进口份额从 65% 降至 15%；同期中国电池对印出口由 33GW 升至 49GW（+47.17%），印度吸纳约 50% 的中国电池出口。</li>
+        <li>中国已于 2025-12-19 提出 WTO 磋商，2026-06-23 设立专家组。</li>
+      </ul>
+      <p class="note" style="margin-bottom:0">→ 对以组件为主的晶澳是压缩，对电池环节出口是结构性机会（2026H1 晶澳光伏电池收入 14.36 亿元、同比 +167.14%，毛利率 13.34%）。<span class="src">[2][6]</span></p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0">拉美：配额递减 + 本地组装</h4>
+      <ul style="font-size:13.5px">
+        <li>巴西：南共市对外统一关税 10.8% 与逐年递减免税配额并存（2025/26 年度 7.17 亿 → 2026/27 年度 4.03 亿 → 2027 清零）；另有报道 2025-07 起提至 25%；2026 年起执行配额递减。</li>
+        <li>墨西哥：2026-01-01 起对无自贸协定国家（含中国）组件关税由 5% 提至 15%，并要求本地组装比例不低于 30%。</li>
+        <li>巴西 99% 组件进口自中国，配额清零意味着 2027 年起成本全线上移；这解释了 2026 前三季度拉美是唯一负增长区域（−6.36%）。</li>
+      </ul>
+      <p class="note" style="margin-bottom:0">→ 晶澳在巴西有圣保罗销售公司与分布式案例，需评估本地化组装/合资的必要性。<span class="src">[2][官网实测]</span></p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0">国内政策：出口退税取消</h4>
+      <ul style="font-size:13.5px">
+        <li>财政部、税务总局公告 2026 年第 2 号：自 <b>2026-04-01</b> 起取消光伏等产品增值税出口退税（此前 2024-12 已由 13% 降至 9%）；电池产品退税率 9%→6%，2027-01-01 起取消。</li>
+        <li>成本测算：约抬升单位成本 <b>0.06–0.07 元/W</b>，出口价需上调至 0.8 元/W 以上才能维持合理利润。</li>
+        <li>行为反应：2026-03 抢出口 32GW（+46%），5 月明显降温，全年出口量转负但均价回升（上半年金额 +14.5%）。</li>
+        <li>后续：2027 年 4 月、2028 年 4 月还有消费税调整；2026-10 拟将光伏领域 12 项技术纳入限制出口目录，2026-01-01 起光伏设备纳入两用物项出口许可。</li>
+      </ul>
+      <p class="note" style="margin-bottom:0">→ 结构性利好已布局海外一体化产能的企业（海外基地不受中国海关出口退税取消影响），晶澳阿曼/埃及正属此类。<span class="src">[9][4][2]</span></p>
+    </div>
+  </div>
+
+  <h3>5.3 风险优先级矩阵</h3>
+  <div class="mx">
+    <div class="cell h">影响程度 ↓ / 紧迫度 →</div><div class="cell h">可延后观察（6–12 月）</div><div class="cell h">需立即处置（0–6 月）</div>
+    <div class="cell h" style="text-align:left">高影响</div>
+    <div class="cell c2"><b>欧盟 CBAM 2028 扩围、SSI 2027 80% 认证</b>碳数据体系需提前 12 个月建设；法国低碳资格已出现撤销案例</div>
+    <div class="cell c3"><b>美国 FEOC / UFLPA / 232 最低价</b>已生效；股权架构、供应链溯源、报价底线三项须同步到位<br><br><b>欧洲去库存 + 出口退税取消</b>直接压制 2026H2–2027 出货与毛利</div>
+    <div class="cell h" style="text-align:left">中低影响</div>
+    <div class="cell c1"><b>印度 ALMM List-III（2028-06）</b>对组件出口影响已提前释放；电池出口反成机会<br><br><b>WTO 争端进展</b></div>
+    <div class="cell c2"><b>巴西配额 2027 清零、墨西哥本地组装 30%</b>需在 2027 年前完成渠道/组装方案评估<br><br><b>知识产权（First Solar TOPCon 337 案）</b>需做规避设计与海外专利布局</div>
+  </div>
+</section>
+
+<!-- 5.5 专题模块 -->
+<div class="specialbox" id="s55">
+<div class="sb-head">专题模块 · QUALIFICATIONS × MARKET FIT</div>
+<section style="scroll-margin-top:64px">
+  <h2><span class="num special">专题</span>资质认证体系与匹配市场</h2>
+  <p class="lead">光伏组件是典型的「认证驱动型」产品：同一块组件，在不同国家需要不同的通行证。本模块把晶澳已持有的资质按四层阶梯拆开，再逐个市场做「认证 ↔ 准入 ↔ 订单」的匹配，最后指出缺口与补证优先级。</p>
+
+  <div class="grid g4" style="margin-bottom:16px">
+    <div class="kpi"><div class="v">95<small> 张</small></div><div class="l">公开可查证书总量</div><div class="n">自愿性工业产品认证 52 张，体系类 41 张<span class="src">[18]</span></div></div>
+    <div class="kpi"><div class="v">&lt;350<small> kg</small></div><div class="l">主流产品法国 PPE2 碳足迹</div><div class="n">单位 kg CO₂e/kWc，达 CRE 招标门槛<span class="src">[19]</span></div></div>
+    <div class="kpi"><div class="v">100<small>%</small></div><div class="l">生产基地 ISO 14001 覆盖</div><div class="n">9 个基地 ISO 50001、ISO 45001 全覆盖<span class="src">[19]</span></div></div>
+    <div class="kpi"><div class="v">23<small> 国</small></div><div class="l">2025 EUPD Top Brand PV</div><div class="n">覆盖五大洲；PVEL 十次 Top Performer<span class="src">[1]</span></div></div>
+  </div>
+
+  <h3>5A.1 认证资产的四层阶梯</h3>
+  <div class="tier">
+    <div class="t"><div class="lv">TIER 1</div><div class="tn">性能与安全基础</div><div class="td">IEC 61215（设计鉴定/型式认可）、IEC 61730-1/-2（安全鉴定）；由 CBTL 实验室出 CB 证书与报告，是几乎所有市场的「入场底座」。<span class="src">[20][21]</span></div></div>
+    <div class="t"><div class="lv">TIER 2</div><div class="tn">区域强制准入</div><div class="td">CE / UKCA / MCS、ETL(UL) / CSA、JET、KS、BIS+ALMM、Inmetro+ANATEL、CEC、DEWA、SASO/SABER、NOM、SEC、WEEE 注册——「没有就不能卖或不能并网/拿补贴」。<span class="src">[20][21][22]</span></div></div>
+    <div class="t"><div class="lv">TIER 3</div><div class="tn">体系与合规管理</div><div class="td">ISO 9001、14001、45001、50001、37301，IEC 62941（组件制造质量体系）、SA8000、ISO 14067、IEC 62994——大客户与政府招标的资格预审项。<span class="src">[19]</span></div></div>
+    <div class="t"><div class="lv">TIER 4</div><div class="tn">碳/ESG/可融资性与场景</div><div class="td">CDP 双 A、EPD（挪威/意大利/荷兰）、法国 Certisolis/ECS、Bloomberg 一流可融资品牌、PVEL、RETC、EUPD、UL 9540A、TÜV 场景证书——「有才拿得到好项目和低成本资金」。<span class="src">[1][19][23][24][25]</span></div></div>
+  </div>
+  <div class="callout"><b>分层规则：</b>Tier 1 + 至少一个目标市场的 Tier 2 是底线；Tier 3 决定能否进大客户短名单；Tier 4 决定溢价、融资成本与中标概率。晶澳的稀缺性在 <b>Tier 4 明显厚于同业</b>，而 Tier 2 的「属地化覆盖」仍有缺口。<span class="src">[21][26]</span></div>
+
+  <h3>5A.2 核心表：认证 × 匹配市场映射</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th style="width:120px">市场/区域</th><th style="width:210px">关键认证与标准</th><th style="width:100px">门槛性质</th><th>晶澳持有情况与对应业务</th></tr></thead>
+    <tbody>
+      <tr><td><strong>欧盟</strong></td><td>CE（LVD 2014/35/EU、EMC、RoHS/REACH）、EN IEC 61215 / 61730；TÜV 为自愿但渠道普遍要求；WEEE 注册<span class="src">[20][21]</span></td><td><span class="tag t-red">强制</span></td><td>官网明确「主要产品获欧盟 CE、德国 TÜV」；PV CYCLE 会员体系；CDP 双 A 与 EPD 支撑 NZIA 非价格标准；<b>缺口</b>：2027-01 起 SSI ESG 认证需覆盖进入 EEA/瑞士/英国组件的 80%，CBAM 铝部件碳数据需常态报送<span class="src">[19][1]</span></td></tr>
+      <tr><td><strong>法国</strong></td><td>PPE2 / ECS 简化碳评估，CRE 招标要求 &gt;100kWp 项目强制 ECS；碳足迹 ≤530 kgCO₂e/kWc 可享 5.5% 优惠增值税<span class="src">[21]</span></td><td><span class="tag t-amber">招标前置</span></td><td>主流产品稳定低于 <b>350 kg CO₂e/kWc</b>，获法国 Certisolis 碳足迹认证；DeepBlue 4.0 Pro 2023–2024 碳足迹下降 18.2%——这是欧盟区最硬的差异化资产<span class="src">[19][25]</span></td></tr>
+      <tr><td><strong>英国</strong></td><td>UKCA（BS EN 61215/61730）、MCS（补贴与优惠税率前置）、WEEE 注册<span class="src">[20][21]</span></td><td><span class="tag t-red">强制 + 补贴前置</span></td><td>MCS 已取得；官网下载中心公开 <b>PV CYCLE UK WEEE Certificate</b> 可下载原件；英国绍斯威克 49MW 地面电站案例<span class="src">[19][26]</span></td></tr>
+      <tr><td><strong>意大利 / 挪威 / 荷兰</strong></td><td>EPD 环境产品声明；意大利 UNI 9177 防火（基于 IEC 报告在当地实验室测）<span class="src">[21]</span></td><td><span class="tag t-amber">竞争加分</span></td><td>完成全价值链主要基地 LCA 审核，更新挪威、意大利 EPD 并新增荷兰 EPD；率先通过 ISO 14067 与 IEC 62994 国际标准认证<span class="src">[19]</span></td></tr>
+      <tr><td><strong>美国 / 加拿大</strong></td><td>UL 61730（原 UL 1703）/ CSA-C22.2 No.61730；OSHA 授权 NRTL：UL、CSA、ETL(Intertek)、TÜV PTL；NEC 690 并网前提<span class="src">[20][22]</span></td><td><span class="tag t-red">强制</span></td><td>已取得 <b>北美 ETL</b>；工商业储能通过 <b>UL 9540A:2025</b>（TÜV NORD 测试）；但双反约 120.69% + UFLPA + FEOC 使认证不构成有效准入——<b>典型「证齐但市场关闭」</b><span class="src">[19][24]</span></td></tr>
+      <tr><td><strong>澳大利亚</strong></td><td>CEC 列名（需 IEC 61215/61730 的 CB 证书+报告），AS/NZS 5033 安装规范；列名才能领 STC 补贴<span class="src">[20][21]</span></td><td><span class="tag t-amber">补贴前置</span></td><td>CEC 已取得；悉尼公司 + 澳大利亚新南威尔士 70MW 案例；2026-10 在 All Energy Australia 发布 HyperGen Pro 系列；EUPD 澳洲 Top Brand PV<span class="src">[19][1]</span></td></tr>
+      <tr><td><strong>日本</strong></td><td>JET-PVm（JIS C 8918 / C 8990、8991、8992 系列），含 0.98g 地震振动测试，证书有效期 3 年<span class="src">[21][22]</span></td><td><span class="tag t-red">强制 + 补贴前置</span></td><td><span class="tag t-amber">待核实</span> 官网认证清单未点名 JET；但设有东京公司、日文站与本地电话/邮箱，属「渠道在、证书待公开」<span class="src">[官网实测]</span></td></tr>
+      <tr><td><strong>韩国</strong></td><td>KS 强制认证（KS C 8561），2020-06 起要求计算组件碳足迹<span class="src">[21]</span></td><td><span class="tag t-red">强制</span></td><td><b>KS 已取得</b>；首尔公司；ISO 14067 / LCA 能力可直接支撑韩国的碳足迹申报要求<span class="src">[19]</span></td></tr>
+      <tr><td><strong>印度</strong></td><td>BIS 强制（IS 14286、IS/IEC 61730 系列，45℃ 环境额外 200h 光老化+工厂审查）；ALMM List-I 组件、List-II 电池<span class="src">[20][21]</span></td><td><span class="tag t-red">强制</span></td><td><b>BIS 已取得</b>；受 BCD 40%/25% 与 ALMM 约束，2025 中国组件对印出口 −39.66%，但电池出口 +47.17%——机会在电池而非组件（2026H1 电池收入 14.36 亿元，+167.14%）<span class="src">[2][6]</span></td></tr>
+      <tr><td><strong>巴西</strong></td><td>Inmetro 强制（Ordinance No.14 / Portaria 140，与 IEC 接轨）、ANATEL；周期长约 3 个月<span class="src">[21][22]</span></td><td><span class="tag t-red">强制</span></td><td><b>DeepBlue 5.0 已完成 ANATEL 认证及 Inmetro 注册</b>；2015 进入、2017 设巴西分公司；连续多年 EUPD「拉美顶级光伏品牌」；巴伊亚 255MW、UFES 大学 5.44MW 等案例<span class="src">[23]</span></td></tr>
+      <tr><td><strong>墨西哥 / 智利 / 哥伦比亚</strong></td><td>墨西哥 NOM 强制 + FIDE 自愿；智利 SEC 强制；均基于 IEC 61215/61730<span class="src">[21]</span></td><td><span class="tag t-red">强制</span></td><td>EUPD Top Brand PV 覆盖墨西哥、智利、哥伦比亚；2025 与墨西哥 Exel Solar 签 260MW 分销、独家供哥伦比亚卡塔赫纳炼油厂 23MW；<span class="tag t-amber">待核实</span> NOM/SEC 具体证书未公开<span class="src">[23][1]</span></td></tr>
+      <tr><td><strong>中东（阿联酋 / 沙特）</strong></td><td>迪拜 DEWA 列名（需 IEC 61215/61646、61730-1/-2、61345）、ADQCC；沙特 SASO IECEE 认可（3 年内有效 CB 报告）+ SABER 平台 PC/SC 证书<span class="src">[21][22]</span></td><td><span class="tag t-red">强制</span></td><td><b>DEWA 已取得</b>；Masdar 阿布扎比 RTC 首批 3GW 为第一大供应商；<span class="tag t-amber">待核实</span> 沙特 SASO/SABER 证书未公开——但沙特已是最大单一出口目的地，属高优先补证项<span class="src">[1][2]</span></td></tr>
+      <tr><td><strong>非洲</strong></td><td>尼日利亚 SONCAP、肯尼亚 PVoC、埃及 GOEIC（均为「出货前验货+符合性证书 COC」模式）、南非 SABS/NRCS<span class="src">[22]</span></td><td><span class="tag t-red">强制（COC）</span></td><td>2026-11 被选为南非某项目<b>独家组件供应商</b>；埃及 Toshka 10.1MW、摩洛哥盖尼特拉 2MW 案例；埃及工厂本地化合资；<span class="tag t-amber">待核实</span> 各国 COC 证书未公开，而非洲出口增速 +43%<span class="src">[官网实测][2]</span></td></tr>
+      <tr><td><strong>中国</strong></td><td>《光伏组件安全要求》《光伏组件铭牌标识要求》强制性国标；CQC / CGC 认证；金太阳认证<span class="src">[21]</span></td><td><span class="tag t-red">强制</span></td><td>首批同时取得 CQC、CGC 两项强标认证；2026-06 获 CTC 新国标防火检测阶段通过、CPVT 防火安全性能验证 + 强标符合性验证、首批「金太阳」新国标认证<span class="src">[27][28]</span></td></tr>
+    </tbody>
+    <caption>「待核实」＝公开渠道（官网/ESG 报告/公告）未检索到明确证书名称，不等于未持有；实际投标须向发证机构数据库按型号+工厂核验。<span class="src">[26]</span></caption>
+  </table></div>
+
+  <h3>5A.3 匹配度矩阵：认证覆盖 × 市场优先级</h3>
+  <div class="mx">
+    <div class="cell h">认证覆盖 ↓ / 市场优先级 →</div><div class="cell h">高优先（P0/P1）</div><div class="cell h">低优先（P2/P3）</div>
+    <div class="cell h" style="text-align:left">证书齐备</div>
+    <div class="cell c1"><b>欧洲（含英/法/意/荷/挪）、巴西、澳洲、阿联酋、韩国</b><br>认证 + 本地公司 + 标杆案例三位一体，可直接放大投入；重点是把 Tier 4 碳资产转成投标加分</div>
+    <div class="cell c2"><b>美国、加拿大、印度、日本</b><br>ETL / BIS / KS 齐备但被关税、ALMM、FEOC 压制；认证维护成本应重新评估，避免无效续证</div>
+    <div class="cell h" style="text-align:left">存在缺口</div>
+    <div class="cell c3"><b>沙特 SASO/SABER、非洲 COC、欧盟 SSI 2027、CBAM 碳数据</b><br>市场增速最高（非洲 +43%、沙特最大单一目的地）却证书披露最薄，是补证第一优先级</div>
+    <div class="cell c2"><b>墨西哥 NOM / 智利 SEC / 以色列 SII / 印尼 SNI / 泰国 TISI</b><br>拉美 2027 配额清零后再评估；东南亚以越南基地对欧亚供货为主，暂不追加</div>
+  </div>
+
+  <h3>5A.4 四条关键洞察与补证建议</h3>
+  <div class="grid g2">
+    <div class="card">
+      <h4 style="margin-top:0">① 认证是「型号 × 工厂」绑定的，不是公司级资产</h4>
+      <p style="font-size:13.5px">改尺寸、改功率、单玻改双玻都视为新型号，原证书不覆盖；改生产基地需重新做工厂审查。这意味着 <b>阿曼、埃及、越南三个海外基地的证书不能沿用中国基地</b>，DeepBlue 5.0、漠蓝、HyperGen Pro 等新品也要按目标市场逐一补证，测试费约 3–8 万元/型号、周期 2–3 个月，必须提前算进报价与投产节奏。<span class="src">[22]</span></p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0">② 门槛正在从「产品认证」迁移到「碳与 ESG 认证」</h4>
+      <p style="font-size:13.5px">欧盟 NZIA 非价格标准（30% 拍卖/年 6GW）、SSI 2027 的 80% 认证、CBAM 2028 拟扩围组件、法国 ECS，都在把碳数据变成准入条件。晶澳的 CDP 双 A、ISO 14067、三国 EPD、&lt;350 kg CO₂e/kWc 是同业少有的先发资产，应把「碳台账」升级为可随投标文件交付的标准数据包。<span class="src">[19][25]</span></p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0">③ 认证齐备 ≠ 市场准入</h4>
+      <p style="font-size:13.5px">美国是最反直觉的一课：ETL/UL 9540A 齐全，但 120.69% 双反、UFLPA 实体清单、FEOC 股权红线让认证失去商业意义。因此市场优先级判断必须「认证覆盖 × 贸易/股权合规」双维度，只看证书会误判。<span class="src">[本报告第 05 章]</span></p>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0">④ 认证资产没有被数字化呈现</h4>
+      <p style="font-size:13.5px">官网下载中心公开了 7 年 ESG 报告、气候/TNFD/TCFD/温室气体报告、30+ 份政策文件，但<b>证书类只挂了 1 张 PV CYCLE UK WEEE</b>。建议建「认证证书检索库」：按国家 / 型号 / 发证机构 / 有效期索引，供海外 EPC、融资方、分销商自助核验，并与第 06 章的线索闭环打通。<span class="src">[26]</span></p>
+    </div>
+  </div>
+
+  <div class="callout warn"><b>补证优先级（建议）：</b>P0 — 沙特 SASO/SABER 与 IECEE CB 更新、欧盟 SSI ESG 认证（2027 前覆盖 80%）、阿曼/埃及工厂属地化证书；P1 — 非洲各国 COC（SONCAP/PVoC/GOEIC/SABS）、CBAM 铝部件碳数据常态报送、日本 JET 与墨西哥 NOM/智利 SEC 的公开核验；P2 — 新品型号在各既有市场的证书延展。原则：先补「高增速市场 + 强制门槛」，再补竞争加分项。</div>
+</section>
+</div>
+
+<!-- 6 -->
+<section id="s6">
+  <h2><span class="num">06</span>官网与数字化出海诊断</h2>
+  <p class="lead">把官网当成「海外线索入口」而不是「电子宣传册」来评估，差距与机会都很清楚。</p>
+
+  <div class="grid g2">
+    <div class="card">
+      <h4 style="margin-top:0"><span class="tag t-green">已具备</span> 品牌信任基础设施</h4>
+      <ul style="font-size:13.5px">
+        <li><b>11 语种站点</b>：覆盖欧洲主要语言、日韩、俄语、西葡语，优于多数中国制造企业的英文单站；</li>
+        <li><b>认证与第三方背书</b>：TÜV/CE/Intertek/MCS/DEWA/BIS/Inmetro 等 + Bloomberg 可融资品牌 + PVEL/RETC/EUPD，直接服务海外项目融资决策；<span class="src">[1]</span></li>
+        <li><b>6 大洲案例库 + 光/储测算工具</b>：为 EPC、安装商、分销商提供选型依据；</li>
+        <li><b>可持续发展与 CDP 双 A</b>：ESG 内容体系完整，契合欧盟非价格招标标准；<span class="src">[官网实测]</span></li>
+        <li><b>英文站新闻更新活跃</b>：2026-10/11 有 All Energy Australia 新品、南非独家供应商、同源光储生态等本地化内容。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0"><span class="tag t-red">待补</span> 线索获取与转化闭环</h4>
+      <ul style="font-size:13.5px">
+        <li><b>无显式询盘表单/线索路由</b>：「立即咨询」指向联系列表页，海外客户需自行判断该给哪个邮箱发信；</li>
+        <li><b>属地网络披露不足</b>：官网仅列 8 处分支，与「16 家销售公司 + 8 个运营中心 + 多个全球仓库」的实际能力不匹配；</li>
+        <li><b>案例库时效性</b>：首屏仍以 MW 级老项目为主，Masdar 3GW、南非独家供应、阿曼/埃及本地产能等新标杆未进入案例体系；</li>
+        <li><b>英文站 SEO 关键词错配</b>：title 锚定 "Solar Panel Suppliers India"，与欧洲/中东/亚太主战场不符；</li>
+        <li><b>缺区域化落地页</b>：无按国家/应用场景组织的 landing page，难以承接本地搜索与展会/路演流量（如 JA Roadshow 2026 欧洲巡展）；<span class="src">[9]</span></li>
+        <li><b>多子域分散</b>：product / compute / service-csp / energystorage / clean 各自为政，缺统一线索归集与归因。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout"><b>可执行方向（B2B 出海获客视角）：</b>
+  ① 建立「国家 × 场景」落地页矩阵（如德国工商业储能、沙特地面电站、巴西分布式），把 11 语种优势转化为长尾搜索覆盖；
+  ② 把「立即咨询」升级为带项目类型/装机规模/区域路由的线索表单，并统一归集到全球线索池；
+  ③ 用 HS 8541（光伏电池/组件）进口商数据与海关流向，反向校验各区域渠道覆盖密度、识别平行进口与串货；
+  ④ 对进入的线索做「清洗—验证—分级」：区分 EPC/开发商、分销商、安装商与平行贸易商，避免销售资源错配；
+  ⑤ 把案例库改造成可按区域/容量/产品型号检索的「可验证交付证据库」，直接服务融资方尽调。<span class="src">[方法论建议]</span></div>
+</section>
+
+<!-- 7 -->
+<section id="s7">
+  <h2><span class="num">07</span>机会判断与策略建议</h2>
+  <p class="lead">按「市场优先级 → 六条策略 → 落地顺序」给出可执行的路线图。</p>
+
+  <h3>7.1 市场优先级矩阵</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th>优先级</th><th>市场</th><th>理由</th><th>建议动作</th></tr></thead>
+    <tbody>
+      <tr><td><span class="tag t-green">P0 · 深耕</span></td><td>中东（阿联酋/沙特/阿曼）+ 北非（埃及）</td><td>Masdar 3GW 标杆、阿曼/埃及产能落地、沙特成中国组件最大单一目的地；非洲出口 +43%</td><td>把「产能共建 + 主权能源客户 + 光储一体化」打包为标准方案，沉淀可复制的本地合资与股权合规模板</td></tr>
+      <tr><td><span class="tag t-green">P0 · 深耕</span></td><td>非洲 / 大洋洲</td><td>出口增速最高（+43% / +45%）；电力短缺推动分布式与集中式招标并行；澳洲高端分布式品牌渗透</td><td>弱电网储能方案 + 本地服务网点；用官网英文站本地化内容承接（南非独家供应商、HyperGen Pro 澳洲发布已有基础）</td></tr>
+      <tr><td><span class="tag t-blue">P1 · 守盘</span></td><td>欧洲</td><td>占出口约 40%、晶澳出货 23%，但去库存与 NZIA/CBAM/SSI 抬高门槛；储能需求旺盛、电网合规成熟</td><td>优先做碳足迹核验与 SSI 认证；以工商业储能（立陶宛/波兰/荷兰/奥地利/克罗地亚/德国项目）为第二曲线抓手<span class="src">[9]</span></td></tr>
+      <tr><td><span class="tag t-blue">P1 · 守盘</span></td><td>亚太（含日本、韩国、越南、澳洲）</td><td>占比 22%；11 月亚太重回最大出口区域；日韩有属地公司</td><td>渠道精细化 + 高功率产品溢价；越南基地转而对欧亚供货</td></tr>
+      <tr><td><span class="tag t-amber">P2 · 谨慎</span></td><td>拉美（巴西/墨西哥/智利/哥伦比亚）</td><td>唯一负增长区域；巴西配额 2027 清零、墨西哥 15% 关税 + 30% 本地组装</td><td>2027 年前完成本地组装/合资或渠道重构评估，不追加纯出口敞口</td></tr>
+      <tr><td><span class="tag t-gray">P3 · 合规化参与</span></td><td>美国</td><td>直接出口不足 1%；关税 + FEOC + UFLPA 三重封锁</td><td>不以出口为目标，保留技术授权/少数股权/供应链服务的合规参与方式；持续跟踪 232 最低价与 Solar IV 后续</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>7.2 六条策略</h3>
+  <div class="grid g3">
+    <div class="card"><h4 style="margin-top:0">① 股权合规前置</h4><p style="font-size:13.5px">把 24.9% / 25% / 40% 三条红线写进海外项目立项模板，所有新建产能先做 FEOC/PFE 穿透测算，再谈产能与选址。避免「建成即需重组」的沉没成本。</p></div>
+    <div class="card"><h4 style="margin-top:0">② 碳数据资产化</h4><p style="font-size:13.5px">针对 CBAM 铝部件、法国碳足迹、SSI 2027 的 80% 认证，建立从硅料到组件的全生命周期碳数据台账与第三方核验；把 CDP 双 A 从品牌资产转为投标加分项。</p></div>
+    <div class="card"><h4 style="margin-top:0">③ 光储协同出海</h4><p style="font-size:13.5px">欧洲做工商业储能（政策与电网标准成熟）、亚非拉做弱电网储能（供电不稳痛点）；复用 16 家销售公司渠道，把「光储+X」从战略口号变成订单结构。<span class="src">[9][4]</span></p></div>
+    <div class="card"><h4 style="margin-top:0">④ 技术溢价覆盖关税</h4><p style="font-size:13.5px">退税取消后必须「量减价升」，只有技术溢价能覆盖关税与碳成本。高功率组件已有 5–8 分/W 溢价，DeepBlue 5.0、Bycium+（量产效率最高 27.5%）、TOPCon 26.73% 纪录应直接转化为区域定价权。<span class="src">[13][4]</span></p></div>
+    <div class="card"><h4 style="margin-top:0">⑤ 产能可调度性</h4><p style="font-size:13.5px">越南（欧亚）、阿曼（中东/欧洲/非洲）、埃及（中东北非 + 电池出口）三基地形成区域调配能力；按各区域月度价格/关税/配额动态分配出货，而非按铭牌产能排产。</p></div>
+    <div class="card"><h4 style="margin-top:0">⑥ 数字获客闭环</h4><p style="font-size:13.5px">官网从「品牌展示」升级为「线索入口」：落地页矩阵 + 区域化询盘路由 + 线索清洗分级 + 案例证据库，把 11 语种与第三方背书转化为可归因的商机。</p></div>
+  </div>
+
+  <div class="callout warn"><b>落地顺序建议：</b>0–3 个月做「合规体检 + 官网线索闭环 + 碳数据台账」（低成本、可逆）；3–9 个月做「欧洲储能项目复制 + 案例库更新 + 区域落地页」；9–24 个月再做「拉美本地化方案、阿曼/埃及满产协同、储能规模收入」。先做 PMF 验证再重资产投入，避免再次放大资产负债率压力。</div>
+</section>
+
+<!-- 8 -->
+<section id="s8">
+  <h2><span class="num">08</span>关键监测指标与风险提示</h2>
+  <div class="grid g2">
+    <div class="card">
+      <h4 style="margin-top:0">建议持续跟踪的 8 个指标</h4>
+      <ol style="font-size:13.5px">
+        <li>组件海外出货占比与境外收入占比的「剪刀差」（反映价格与区域结构变化）</li>
+        <li>境外毛利率 vs 境内毛利率（当前 3.02% vs −2.86%）</li>
+        <li>阿曼项目爬坡进度与满产时点、埃及项目建设节点</li>
+        <li>储能业务收入占比与海外订单占比（对比天合 95%+、晶科约 80%）</li>
+        <li>欧洲月度出口量与德国 EEG 2027 补贴条款、渠道库存</li>
+        <li>美国 232 最低价执行、FEOC 细则更新、UFLPA 清单扩容</li>
+        <li>欧盟 SSI 认证覆盖比例与 CBAM 扩围立法进度</li>
+        <li>资产负债率与经营性现金流（资本结构能否支撑下一轮海外投入）</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h4 style="margin-top:0">口径与风险提示</h4>
+      <ul style="font-size:13.5px">
+        <li>「海外出货占比」（组件出货量口径）与「境外收入占比」（合并报表地区口径）不可混用；本报告中已分别标注。</li>
+        <li>2026 年个股数据以半年报（截至 6/30）为主，三季报及全年多为行业媒体与券商统计，口径与来源存在差异。</li>
+        <li>海外产能为铭牌/规划产能，与实际产出、投产节奏存在差异；阿曼/埃及项目股权结构以公司公告为准。</li>
+        <li>巴西关税存在 10.8% 配额制与 25% 两种表述并存，实际适用须按具体 HS 编码与生效法规核对。</li>
+        <li>行业出口区域增速、市占率等来自 InfoLink、S&amp;P Global、机电商会、PV Tech Research 等第三方统计，可能存在修订。</li>
+        <li>本报告基于公开信息整理，不构成投资建议或法律/税务意见。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section id="s9">
+  <h2><span class="num">09</span>数据来源</h2>
+  <p class="lead">按报告中引用编号列出；优先采用公司公告、财报原文与政府/行业机构文件。</p>
+  <div class="card sources">
+    <ol>
+      <li>晶澳官网《从产品出口到产能共建：晶澳出海进入新阶段》2026-10-23 — jasolar.com/index.php?a=show&amp;c=index&amp;catid=961&amp;id=1073&amp;m=content</li>
+      <li>《2025 年我国光伏产业对外贸易形势分析》机电商会/四川商务 — tradesichuan.com/jmzx/4804.html；及 2026 年出口月度统计（InfoLink、全球贸易观察）</li>
+      <li>《晶澳科技：投资者关系活动记录表》2026-10-30（巨潮资讯网 / 新华财经） — cnfin.com/announ/detail/index.html?dannoun=lcdetail&amp;id=846731170138</li>
+      <li>《晶澳太阳能科技股份有限公司 2026 年半年度报告》深交所披露 PDF（2026-08-28） — disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-28/1f643152-34e0-4398-bf54-6d7d9c200c9b.PDF</li>
+      <li>《以资本市场对抗周期，"一个晶澳"的突围时刻》商学院杂志 8 月刊；及中国经济网/虎嗅《巨亏百亿，74 岁河北老板把两女儿推上"火线"》2026-08-26</li>
+      <li>《晶澳科技中报毛利率扭亏，出货量稳居头部》中宏网/证券之星 — gp.zhonghongwang.com/show-7-79051-1.html；及《Q3 减亏近四成》腾讯新闻 2026-11-03</li>
+      <li>《晶澳埃及制造基地开工，中国光伏产业链埃及投资超 15 亿美元》索比光伏网 2025-12-30；及《92% 组件受限，出口美国光伏产业链近乎全线遇管制》浙江制造预警平台（PV Tech Research）</li>
+      <li>《关于"质量回报双提升"行动方案进展的公告》2026-04-29，深交所披露 PDF；及第三方报告库对 2025 年报/2026 半年报的数据整理（sgpjbg.com.cn）</li>
+      <li>财政部、税务总局公告 2026 年第 2 号《关于调整光伏等产品出口退税政策的公告》 — szs.mof.gov.cn/zhengcefabu/202601/t20260109_3981637.htm</li>
+      <li>《不止形象升级：透视"一个晶澳"的全球化布局》中国经济时报 / 界面新闻 2026</li>
+      <li>商务部贸易救济信息网《美国作出晶体硅光伏电池双反终裁》 — cacs.mofcom.gov.cn/article/ajycs/myhbgjaj/202601/186935.html</li>
+      <li>《晶澳科技发展前景研判》基于 2026 半年报的公开研判（sgpjbg.com）；及《阿特斯关于定期报告信息披露监管问询函的回复公告》上海证券报 2026-07-09</li>
+      <li>财联社《晶澳科技：高功率组件海外溢价显著 全年扭亏为盈目标明确》2026-05-06 — cls.cn/detail/xk/5f634359eca8efb7637e176291a59b85</li>
+      <li>《美国将东方日升、晶澳等企业的税率降到零？》21 世纪经济报道 2026-11-19；及《2026 最后一月，美欧印三大光伏市场再遇变局》同花顺 2026-12-22</li>
+      <li>大公文汇《美国近年以"强迫劳动"为借口非法制裁中企回顾》；及 PV Tech Research《光伏制造与技术季报》相关摘要</li>
+      <li>官网实测页面：首页、/html/en 英文站、「全球分支机构」(catid=14)、「经典案例」(catid=443)、「新闻中心」(catid=419)、可持续发展栏目，抓取日期 2026-12-25</li>
+      <li>同业年报/半年报摘要：晶科能源 2025 年报（上交所）、天合光能 2025 年报（上交所）、隆基绿能 2025 年报、通威股份业绩说明会报道；InfoLink 组件出货排名</li>
+      <li><b>【专题模块补充来源】</b>企业资质数据库《晶澳太阳能科技股份有限公司 资质与认定信息》（证书总量 95 张、按类型与年份统计） — qibook.com/company-wiki-s/jingaotaiyangnengkejigufenyouxiangongsi-65b5dfbb.html</li>
+      <li>晶澳官网「可持续发展—达成绩效」(catid=713) 及英文站 Our Performance (catid=723)：ISO 9001 / IEC 62941 / 14001 / 45001 / 50001 / 37301、SA8000、ISO 14067、IEC 62994、EPD、法国 PPE2 &lt;350 kg CO₂e/kWc、CE / ETL / MCS / TÜV / CEC / BIS / KS、UL 9540A 等</li>
+      <li>海关总署《出口商品技术指南 · 光伏组件》2024-07 — guangzhou.customs.gov.cn/.../2025041509104061351.pdf（英国 MCS、欧洲认证、澳洲 CEC、北美 NRTL、IEC/UL/EN/JIS/BIS 标准对照）</li>
+      <li>《2026 光伏组件国际认证：CE、UL 与 SASO 三大体系｜国际认证指南》，数据源：上海市市场监督管理局《2024 新能源汽车、锂电池、光伏等重点产品国际认证指南报告》、上海市商务委员会《2025 上海市光伏行业"走出去"指导手册》 — sgpjbg.com/labels/guangfuzujianguojirenzheng/1/7623586.html</li>
+      <li>《光伏组件和储能柜出口：认证与单证清单》dlxnsolar.com/zh/tech/article/pv-ess-export-certification-zh；及《光伏组件出口一般要做哪些认证?》desunpv.com/news/3172.html（各市场强制认证、COC 模式、型号与工厂绑定规则）</li>
+      <li>晶澳官网《Intersolar South America 2026 亮相，晶澳光储方案加速落地拉美》2026-08-31（DeepBlue 5.0 已完成巴西 ANATEL 认证及 Inmetro 注册、EUPD 拉美顶级品牌、墨西哥 260MW、哥伦比亚 23MW）</li>
+      <li>晶澳储能官网《JA's C&amp;I BESS Products Passed the UL 9540A:2025 Safety Test》（TÜV NORD 测试） — jasolar.com/energystorage/news/detail?id=6</li>
+      <li>《晶澳智造：低碳未来 无限可能》索比光伏网（法国 Certisolis 碳足迹、意大利/挪威 EPD、Intertek 绿叶认证、CTC 环保光伏产品认证、IEC TS 62994、TÜV 南德零碳工厂认证） — solarbe.com</li>
+      <li>晶澳官网「下载中心」(catid=743) 与「WEEE 证书」(catid=747)：ESG/气候/TNFD/TCFD/温室气体报告与政策文件清单、PV CYCLE UK WEEE Certificate PDF — jasolar.com/uploadfile/publish/cn/weee/PV-CYCLE-UK-WEEE-Certificate.pdf</li>
+      <li>晶澳官网《晶澳斩获三项认证 锚定新国标领跑身位》2026-06-17（CTC 新国标防火、CPVT 防火安全性能验证与强标符合性验证）</li>
+      <li>晶澳官网《SNEC 2026丨效率双冠，认证满贯！》（TÜV 南德绿色智算中心光伏六维综合认证、TÜV 北德抗生物沉积、TÜV 莱茵抗遮挡、IEC TS 63209-1 扩展应力测试、首批新国标金太阳认证）</li>
+    </ol>
+  </div>
+</section>
+
+<footer>
+  <p>JA Solar 晶澳太阳能出海调研报告 · 生成于 2026-12-25 · 由 WorkBuddy 基于公开信息整理</p>
+  <p>本报告为研究与决策参考，不构成投资建议；所有数据请以公司原始公告与监管机构披露文件为准。</p>
+</footer>
+
+</div>
+</body>
+</html>
